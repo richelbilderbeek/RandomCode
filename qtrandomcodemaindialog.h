@@ -27,7 +27,6 @@ private:
   Ui::QtRandomCodeMainDialog *ui;
 
 private slots:
-  void on_button_about_clicked();
   void on_button_generate_clicked();
 };
 

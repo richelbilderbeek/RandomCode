@@ -9,11 +9,8 @@
 #include <QDesktopWidget>
 #include <QKeyEvent>
 
-#include "about.h"
-#include "qtaboutdialog.h"
 #include "ui_qtrandomcodemaindialog.h"
 #include "randomcode.h"
-#include "randomcodemenudialog.h"
 #pragma GCC diagnostic pop
 
 ribi::QtRandomCodeMainDialog::QtRandomCodeMainDialog(QWidget *parent) :
@@ -48,12 +45,4 @@ void ribi::QtRandomCodeMainDialog::on_button_generate_clicked()
   {
     ui->textEdit->append(s.c_str());
   }
-}
-
-void ribi::QtRandomCodeMainDialog::on_button_about_clicked()
-{
-  About about = RandomCodeMenuDialog().GetAbout();
-  //about.AddLibrary("QtConnectThreeWidget version: " + QtConnectThreeWidget::GetVersion());
-  QtAboutDialog d(about);
-  this->ShowChild(&d);
 }
