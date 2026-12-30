@@ -1,3 +1,9 @@
 {
-  "aliveStatusCodes": [0, 200, 403, 503]
+  "aliveStatusCodes": [
+    0,
+    200,
+    403,
+    503,
+    429
+  ]
 }
