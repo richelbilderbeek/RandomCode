@@ -6,3 +6,8 @@ RandomCode
 Richèl
 pleaz
 programm
+CI
+GoatCounter
+Zensical
+ID
+GPL
